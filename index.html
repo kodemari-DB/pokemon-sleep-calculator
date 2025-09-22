@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ポケモン出現数計算機</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1"></script>
+</head>
+
+<body>
+  <h1>ポケモン出現数計算機</h1>
+
+  <!-- マップ選択をする欄 -->
+  <div class="choice-container">
+    <button class="choice-btn" data-key="Wakakusa" data-label="ワカクサ">ワカクサ</button>
+    <button class="choice-btn" data-key="Cyan" data-label="シアン">シアン</button>
+    <button class="choice-btn" data-key="Taupe" data-label="トープ">トープ</button>
+    <button class="choice-btn" data-key="Unohana" data-label="ウノハナ">ウノハナ</button>
+    <button class="choice-btn" data-key="LapisLazuli" data-label="ラピスラズリ">ラピスラズリ</button>
+    <button class="choice-btn" data-key="Gold" data-label="ゴールド">ゴールド</button>
+    <button class="choice-btn" data-key="WakakusaEX" data-label="ワカクサEX">ワカクサEX</button>
+  </div>
+
+  <!-- カビゴンエナジーを入力する欄 -->
+  <p>現在のカビゴンエナジー<input type="text" id="kabienergy" value=""></p>
+
+  <!-- 計算実行ボタン -->
+  <div class="button-container">
+    <button>計算する</button>
+  </div>
+
+  <!-- 計算結果を出力する領域 -->
+  <div id="result-container">
+    <div id="result"></div>         <!-- 元のテーブル出力先 -->
+    <div id="chart-container"></div> <!-- グラフ置き場 -->
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
